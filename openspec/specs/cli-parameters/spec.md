@@ -1,7 +1,8 @@
-# Specification: CLI Parameters
+# cli-parameters Specification
 
-## ADDED Requirements
-
+## Purpose
+TBD - created by archiving change add-split-parameters. Update Purpose after archive.
+## Requirements
 ### Requirement: Input File Parameter
 The system SHALL accept a positional argument specifying the path to the input PDF file.
 

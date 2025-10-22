@@ -1,7 +1,8 @@
-# Specification: PDF Splitting
+# pdf-splitting Specification
 
-## ADDED Requirements
-
+## Purpose
+TBD - created by archiving change add-split-parameters. Update Purpose after archive.
+## Requirements
 ### Requirement: PDF Analysis
 The system SHALL analyze the input PDF to determine page count and individual page sizes before splitting.
 
