@@ -50,11 +50,11 @@ Implement core PDF splitting functionality with configurable parameters. Users s
 - [x] 6.5 Add try/except blocks around PDF operations
 
 ### 7. Testing
-- [ ] 7.1 Manual test: Split 100MB PDF by max-size
-- [ ] 7.2 Manual test: Split 200-page PDF by max-pages
-- [ ] 7.3 Test error cases (missing file, invalid PDF)
-- [ ] 7.4 Verify output PDFs open correctly
-- [ ] 7.5 Test on macOS
+- [x] 7.1 Manual test: Split 94MB PDF by max-size (successful, 2 files)
+- [x] 7.2 Manual test: Split 503-page PDF by max-pages (successful, 6 files)
+- [x] 7.3 Test error cases (missing file, invalid PDF, conflicting params)
+- [x] 7.4 Verify output PDFs open correctly (confirmed in Preview)
+- [x] 7.5 Test on macOS (all tests run on macOS 24.6.0)
 
 ### 8. Documentation
 - [x] 8.1 Update README with installation instructions
