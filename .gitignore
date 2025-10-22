@@ -1,0 +1,146 @@
+# Splitit - PDF Splitting Utility
+# Comprehensive .gitignore for Python/Go/Rust development
+
+# ===== General =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ===== Python =====
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# UV specific
+.uv/
+uv.lock
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# ===== Go =====
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# ===== Rust =====
+# Compiled files
+target/
+**/*.rs.bk
+*.pdb
+
+# Cargo.lock (optional - uncomment if you want to ignore it)
+# Cargo.lock
+
+# ===== Project Specific =====
+# Test PDFs and output
+examples/output/
+test_output/
+*.pdf
+!examples/sample*.pdf
+
+# Temporary split files
+*_part*.pdf
+
+# Build artifacts
+bin/
+out/
+release/
+
+# Sprint archives (keep active sprints, ignore archives)
+sprints/archive/
+
+# OpenSpec archives
+openspec/changes/archive/
+
+# Local configuration
+.env.local
+config.local.*
+
+# IDE specific
+*.code-workspace
+
