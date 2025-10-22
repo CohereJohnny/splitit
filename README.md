@@ -10,32 +10,98 @@ Splitit helps you split PDFs that are larger than a specified size into smaller,
 - Processing large scanned documents in smaller batches
 - Archiving large PDFs in more manageable chunks
 
-## Features (Planned)
+## Features
 
 - **Flexible splitting strategies:**
-  - Split by maximum file size (e.g., `--max-size 25` for 25MB chunks)
-  - Split by target file size with variance (e.g., `--target-size 40`)
-  - Split by maximum pages per file (e.g., `--max-pages 50`)
-  - Split by equal page distribution (e.g., `--pages-per-file 25`)
+  - ✅ Split by maximum file size (e.g., `--max-size 25` for 25MB chunks)
+  - ✅ Split by maximum pages per file (e.g., `--max-pages 50`)
+  - 🚧 Split by target file size with variance (planned for Sprint 2)
+  - 🚧 Split by equal page distribution (planned for Sprint 2)
 - **Smart processing:**
-  - Preserves PDF metadata
-  - Memory-efficient handling of large files
-  - Progress reporting for long operations
-  - Comprehensive error handling
-- **Cross-platform:** Works on macOS, Linux, and Windows
+  - ✅ Preserves PDF metadata
+  - ✅ Progress reporting during splitting
+  - ✅ Comprehensive error handling with helpful messages
+  - ✅ Memory-efficient handling of large files
+- **Cross-platform:** Works on macOS, Linux, and Windows (requires Python 3.11+)
+
+## Installation
+
+### Requirements
+- Python 3.11 or higher
+- [UV](https://docs.astral.sh/uv/) package manager
+
+### Install UV (if not already installed)
+
+```bash
+# macOS/Linux
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Windows (PowerShell)
+powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+### Install Splitit
+
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/splitit.git
+cd splitit
+
+# UV will automatically create a virtual environment and install dependencies
+uv sync
+```
+
+## Usage
+
+### Basic Examples
+
+```bash
+# Split by max size (default: 50MB)
+uv run splitit large_document.pdf
+
+# Split with custom max size (25MB chunks)
+uv run splitit document.pdf --max-size 25
+
+# Split by max pages (50 pages per file)
+uv run splitit document.pdf --max-pages 50
+
+# Specify output directory
+uv run splitit document.pdf --max-size 30 -o ./output
+```
+
+### Command-Line Options
+
+```
+positional arguments:
+  input_file            Path to the input PDF file
+
+options:
+  -h, --help            Show help message and exit
+  -s, --max-size MB     Maximum output file size in megabytes (default: 50)
+  -p, --max-pages N     Maximum pages per output file
+  -o, --output-dir DIR  Output directory (default: same as input file)
+```
+
+### Output Format
+
+Output files are named with sequential part numbers:
+- `document_part1.pdf`
+- `document_part2.pdf`
+- `document_part3.pdf`
+- etc.
 
 ## Status
 
-🚧 **In Active Development** - This project is in early development following a sprint-based workflow.
+✅ **Sprint 1 Complete** - Core functionality implemented!
 
-Current sprint: Sprint 1 (TBD - tech stack selection and initial implementation)
+Current sprint: Sprint 1 (Python + UV + PyPDF2)
 
-## Tech Stack (To Be Decided)
+## Tech Stack
 
-Options under consideration:
-- **Python + UV** - Fast prototyping, rich PDF ecosystem
-- **Go** - Single binary, good performance
-- **Rust** - Maximum performance, memory safety
+- **Python 3.11+** - Primary implementation language
+- **UV** - Fast Python package and project manager
+- **PyPDF2** - PDF processing library
+- **argparse** - CLI argument parsing (Python stdlib)
 
 ## Development
 

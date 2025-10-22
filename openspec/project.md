@@ -6,32 +6,18 @@ Splitit is a command-line utility for splitting large PDF files into smaller chu
 ## Tech Stack
 
 ### Core Technologies
-- **[Python/Go/Rust - TBD]** - Primary implementation language
-- **UV** (if Python) - Fast Python package and project manager
-- **PDF Processing Library** - [PyPDF2/pikepdf for Python, or native libraries for Go/Rust]
+- **Python 3.11+** - Primary implementation language
+- **UV** - Fast Python package and project manager
+- **PyPDF2** - PDF processing library (initial implementation)
+- **argparse** - CLI argument parsing (Python standard library)
 
-### Tech Stack Recommendations
-
-**Python with UV** (Recommended for MVP):
-- ✅ Fastest to prototype and iterate
+### Why Python + UV?
+- ✅ Fastest path to MVP and iterative development
 - ✅ Rich PDF library ecosystem (PyPDF2, pikepdf, PyMuPDF)
-- ✅ UV provides fast dependency management and project setup
+- ✅ UV provides blazingly fast dependency management
 - ✅ Easy cross-platform distribution
-- ⚠️ Requires Python runtime on target system
-
-**Go**:
-- ✅ Single binary distribution (no runtime needed)
-- ✅ Good performance and concurrency
-- ✅ Cross-platform compilation built-in
-- ⚠️ Smaller PDF library ecosystem
-- ⚠️ More boilerplate code
-
-**Rust**:
-- ✅ Maximum performance and memory safety
-- ✅ Single binary distribution
-- ✅ Great CLI tooling (clap, indicatif)
-- ⚠️ Steeper learning curve
-- ⚠️ Limited mature PDF libraries
+- ✅ Excellent for sprint-based development and rapid iteration
+- 📝 Future consideration: Can rewrite in Go/Rust if single-binary distribution becomes essential
 
 ## Project Conventions
 
